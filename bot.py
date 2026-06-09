@@ -1,5 +1,5 @@
-TOKEN = "8737034764:AAGcA-25BosyewLBrrT2Am5gUnCpD1k0fF8"
-
+import os
+TOKEN = os.getenv("BOT_TOKEN")
 from telegram import (
     Update,
     ReplyKeyboardMarkup,
